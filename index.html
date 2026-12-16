@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wake the Sun</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="band"><div class="wrap">
+  <svg class="sun" id="sun" viewBox="-50 -50 100 100" aria-label="Overall progress"></svg>
+  <div>
+    <h1>Wake the Sun</h1>
+    <p>Pick a chapter. Every camp you clear lights up the sun.</p>
+    <div class="stats"><span class="chip">Stars <b id="starCount">0</b>/<span id="starMax">0</span></span><span class="chip">Rank <b id="rank">Newcomer</b></span></div>
+  </div>
+</div></div>
+<main class="wrap" id="app"></main>
+
+<script src="chapters/catalog.js"></script>
+<script src="assets/engine.js"></script>
+<script>Quest.library();</script>
+</body>
+</html>
